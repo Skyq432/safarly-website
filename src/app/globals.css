@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "./site.css";
+
+/* Safarly brand tokens for Tailwind utilities (bg-navy, text-gold, font-sans ...) */
+@theme {
+  --color-navy: #152f40;
+  --color-ink: #0b1c28;
+  --color-gold: #dea253;
+  --color-gold-light: #f0c884;
+  --color-gold-dark: #8f5d24;
+  --color-mist: #f3f6f8;
+  --color-sand: #f4ede2;
+  --font-sans: P, system-ui, sans-serif;
+  --font-mono: Consolas, "SF Mono", ui-monospace, monospace;
+}
